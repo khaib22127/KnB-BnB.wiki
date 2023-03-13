@@ -1,0 +1,1 @@
+![Dbdiamgram](https://github.com/khaib22127/API-project/blob/main/assets/airbnb_dbdiagram.png)
