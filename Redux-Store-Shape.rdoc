@@ -24,7 +24,7 @@
 
   reviews: {
 
-    spot: {
+    SpotReview: {
       [reviewId]: {
         reviewData,
         User: {
@@ -35,7 +35,7 @@
       optionalOrderedList: [],
     },
     
-    user: {
+    User: {
       [reviewId]: {
         reviewData,
         User: {
