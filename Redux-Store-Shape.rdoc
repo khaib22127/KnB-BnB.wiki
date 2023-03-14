@@ -9,10 +9,8 @@
       [spotId]: {
         spotData,
       },
-
       optionalOrderedList: [],
     },
-    
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
@@ -23,7 +21,6 @@
   },
 
   reviews: {
-
     SpotReview: {
       [reviewId]: {
         reviewData,
@@ -34,7 +31,6 @@
       },
       optionalOrderedList: [],
     },
-    
     User: {
       [reviewId]: {
         reviewData,
@@ -49,6 +45,8 @@
       optionalOrderedList: [],
     },
   },
+
+
   bookings: {
     user: {
       [bookingId]: {
@@ -59,7 +57,6 @@
       },
       optionalOrderedList: [],
     },
- 
     spot: {
       [bookingId]: {
         bookingData,
